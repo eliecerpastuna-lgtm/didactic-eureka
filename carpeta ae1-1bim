@@ -1,0 +1,41 @@
+
+Problemática
+
+Un cine desea optimizar su sistema de facturación
+y análisis de ventas de entradas.
+=============================================
+  Cliente 1 
+Nombre t Apellido del cliente: Eliecer Pastuña 
+La cantidad de entradas a comprar: 3
+Precio unitario de la entrada: 6.50
+---------------------------------------------
+Cliente 2 
+El nombre y Apellido del cliente: Camila Olivo
+La cantidad de entradas a comprar: 1
+Precio unitario de la entrada: 8.00
+
+=============================================
+          REPORTE DETALLADO DE VENTAS      
+En el primer cliente, el precio dado de 6.50 por 
+valor unitario es por que la compra fue mayor a la compra
+del segundo cliente y se le da un descuento que por la
+compra de 3 entradas el descuento fue del 20%
+
+
+=============================================
+Cliente: Eliecer Pastuña
+Cantidad de Entradas: 3 | Precio Unitario: $6.50
+Total a Pagar: $15.60
+---------------------------------------------
+Cliente: Camila Olivo
+Cantidad de Entradas: 1 | Precio Unitario: $8.00
+Total a Pagar: $7.20
+---------------------------------------------
+
+=============================================
+             ANÁLISIS ESTADÍSTICO            
+=============================================
+Promedio de ventas realizadas: $11.40
+Venta de MAYOR monto:           $15.60
+Venta de MENOR monto:           $7.20
+=============================================
